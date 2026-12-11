@@ -9,25 +9,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - run: cargo build
   unit_test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - run: cargo test
   integration_test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - run: tools/integration_test.sh
   coverage:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - run: tools/coverage.sh
       - uses: codecov/codecov-action@v7.1.1
         with:

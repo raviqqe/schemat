@@ -15,7 +15,7 @@ jobs:
     environment: ${{ github.ref == 'refs/heads/main' && 'release' || '' }}
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - run: cargo install cargo-workspaces
       - uses: rust-lang/crates-io-auth-action@v1.0.6
         id: auth
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - id: version
         run: echo version=v$(cargo run -- --version | grep -o '[0-9.]*') > ${{ github.output }}
       - uses: raviqqe/goreleaser-action@v1.0.2
