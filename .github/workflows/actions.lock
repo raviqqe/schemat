@@ -6,31 +6,31 @@ workflows:
     '.github/workflows/bench.yaml':
         - 'actions/checkout@v7.0.1'
         - 'codspeedhq/action@v5.8.1'
-        - 'raviqqe/cargo-cache@v1.0.4'
+        - 'raviqqe/cargo-cache@v1.0.5'
     '.github/workflows/dependabot.yaml': []
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
         - 'lycheeverse/lychee-action@v2.9.0'
-        - 'raviqqe/cargo-cache@v1.0.4'
+        - 'raviqqe/cargo-cache@v1.0.5'
         - 'streetsidesoftware/cspell-action@v9.3.0'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'raviqqe/cargo-cache@v1.0.4'
+        - 'raviqqe/cargo-cache@v1.0.5'
         - 'raviqqe/goreleaser-action@v1.0.2'
         - 'rust-lang/crates-io-auth-action@v1.0.6'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'codecov/codecov-action@v7.1.1'
-        - 'raviqqe/cargo-cache@v1.0.4'
+        - 'raviqqe/cargo-cache@v1.0.5'
 dependencies:
-    'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae':
-        ref: 'v5.0.5'
-        commit: 'sha1-27d5ce7f107fe9357f9df03efb73ab90386fccae'
-        owner_id: 44036562
-        repo_id: 215566462
     'actions/cache@668228422ae6a00e4ad889ee87cd7109ec5666a7':
         ref: 'v5.0.4'
         commit: 'sha1-668228422ae6a00e4ad889ee87cd7109ec5666a7'
+        owner_id: 44036562
+        repo_id: 215566462
+    'actions/cache@v6.1.0':
+        ref: 'v6.1.0'
+        commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
     'actions/checkout@v7.0.1':
@@ -68,13 +68,13 @@ dependencies:
         commit: 'sha1-e7477775783ea5526144ba13e8db5eec57747ce8'
         owner_id: 74027027
         repo_id: 320929718
-    'raviqqe/cargo-cache@v1.0.4':
-        ref: 'v1.0.4'
-        commit: 'sha1-4c7db86c0f73cc94a5608ad8b09e7a8e136fd259'
+    'raviqqe/cargo-cache@v1.0.5':
+        ref: 'v1.0.5'
+        commit: 'sha1-5cddd5ecf7f81487428a900dd257e07497dd86c4'
         owner_id: 9584358
         repo_id: 743024449
         uses:
-            - 'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae'
+            - 'actions/cache@v6.1.0'
     'raviqqe/goreleaser-action@v1.0.2':
         ref: 'v1.0.2'
         commit: 'sha1-2ec1f4c6dd2c754f5f9c7779e8de095c0cf64e62'

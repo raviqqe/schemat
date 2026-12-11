@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - run: cargo clippy --all-targets -- -D warnings
   format:
     runs-on: ubuntu-latest
