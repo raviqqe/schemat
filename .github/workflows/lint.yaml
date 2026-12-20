@@ -27,10 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-        # spell-checker: ignore lycheeverse
-      - uses: lycheeverse/lychee-action@v2.9.0
-        with:
-          fail: true
+      - uses: raviqqe/muffy@v0.5.12
   gherkin:
     runs-on: ubuntu-latest
     steps:
