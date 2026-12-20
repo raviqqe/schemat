@@ -12,6 +12,7 @@
     "itertools",
     "lcov",
     "mfmt",
+    "muffy",
     "multispace",
     "raviqqe",
     "rustfmt",
