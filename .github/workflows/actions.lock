@@ -11,7 +11,7 @@ workflows:
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
         - 'raviqqe/cargo-cache@v1.0.5'
-        - 'raviqqe/muffy@v0.5.14'
+        - 'raviqqe/muffy@v0.5.15'
         - 'streetsidesoftware/cspell-action@v10.0.0'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
@@ -77,9 +77,9 @@ dependencies:
         repo_id: 918199623
         uses:
             - 'goreleaser/goreleaser-action@e24998b8b67b290c2fa8b7c14fcfa7de2c5c9b8c'
-    'raviqqe/muffy@v0.5.14':
-        ref: 'v0.5.14'
-        commit: 'sha1-51d882685a0ca1736da5e7df792048786091f5a9'
+    'raviqqe/muffy@v0.5.15':
+        ref: 'v0.5.15'
+        commit: 'sha1-113f86283c704ec6e906d0b2c9868501a4fe397d'
         owner_id: 9584358
         repo_id: 972941557
         uses:
